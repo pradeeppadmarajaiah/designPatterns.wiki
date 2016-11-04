@@ -1,0 +1,1 @@
+## Complete explanation is available @ [DAO Pattern Tutorial](http://bit-i-know.blogspot.in/2016/11/dao-factory-design-pattern-tutorial.html) 
